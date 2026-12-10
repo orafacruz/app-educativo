@@ -1,0 +1,15 @@
+# conteúdo privado
+local/
+
+# transcrições e mídia de terceiros (nunca versionar)
+docs/aprendizagem/fontes/
+*.vtt
+*.srt
+*.mp3
+*.mp4
+
+# ambiente
+.env
+.env.*
+node_modules/
+.DS_Store
